@@ -40,7 +40,6 @@ export function PinGate({ children }: { children: React.ReactNode }) {
           <input id="shared-pin" className="text-input pin-input" type="password" inputMode="numeric" autoComplete="current-password" value={pin} onChange={(event) => setPin(event.target.value)} required />
           {message && <p className="field-error" role="alert">{message}</p>}
           <button className="button button-primary button-full" type="submit">Continuar</button>
-          <p className="hint">Modo de muestra: PIN 1234 (cambialo en <code>.env</code>).</p>
         </form>
       </main>
     );
